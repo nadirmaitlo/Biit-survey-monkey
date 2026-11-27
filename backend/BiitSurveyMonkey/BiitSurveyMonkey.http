@@ -1,0 +1,6 @@
+@BiitSurveyMonkey_HostAddress = http://localhost:5111
+
+GET {{BiitSurveyMonkey_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

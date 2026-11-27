@@ -1,0 +1,43 @@
+# ==============================================================================
+# BIIT Survey Monkey - Root .gitignore
+# Monorepo containing both backend (.NET) and frontend (React)
+# ==============================================================================
+
+# OS generated files
+.DS_Store
+Thumbs.db
+*.log
+runtime-error.log
+runtime-output.log
+
+# ==============================================================================
+# Backend (.NET)
+# ==============================================================================
+backend/bin/
+backend/obj/
+backend/.vs/
+backend/*.csproj.user
+backend/*.user
+backend/*.userprefs
+backend/[Bb]in/
+backend/[Oo]bj/
+
+# ==============================================================================
+# Frontend (React / Node)
+# ==============================================================================
+frontend/node_modules/
+frontend/build/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/coverage/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*<|close|>response<|sep|><|close|>message<|sep|>

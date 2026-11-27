@@ -1,0 +1,300 @@
+/* ---------- RESET ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+/* ---------- WRAPPER ---------- */
+.dashboard-wrapper {
+  min-height: 100vh;
+  background: #f6f8f6;
+  display: flex;
+  justify-content: center;
+}
+
+.dashboard-container {
+  width: 100%;
+  max-width: 430px;
+  background: #f6f8f6;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  min-height: 100vh;
+}
+
+/* ---------- HEADER ---------- */
+.dashboard-header {
+  background: #ffffff;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  background: #2e7d32;
+  color: #fff;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.logo-text {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2e7d32;
+}
+
+.logout-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* ---------- CONTENT ---------- */
+.dashboard-content {
+  padding: 18px;
+  flex: 1;
+  padding-bottom: 80px;
+  position: relative;
+}
+
+/* ---------- WELCOME ---------- */
+.welcome-text {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+/* ---------- STATS ---------- */
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.stat-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 14px 10px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.stat-icon {
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+.stat-icon.available { color: #2e7d32; }
+.stat-icon.pending { color: #f9a825; }
+.stat-icon.done { color: #2e7d32; }
+
+.stat-label {
+  font-size: 11px;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+
+.stat-number {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* ---------- SURVEYS ---------- */
+.surveys-section {
+  margin-top: 10px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.view-all-btn {
+  background: none;
+  border: none;
+  color: #2e7d32;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.surveys-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.survey-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.survey-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.start-survey-btn {
+  width: 100%;
+  background: #2e7d32;
+  color: #ffffff;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ---------- FLOATING BUTTON - INSIDE DASHBOARD CONTAINER ---------- */
+.fab-btn {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  width: 56px;
+  height: 56px;
+  background: #2e7d32;
+  color: #fff;
+  border-radius: 50%;
+  border: none;
+  font-size: 28px;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(46, 125, 50, 0.4);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+  z-index: 10;
+}
+
+.fab-btn:hover {
+  background: #1b5e20;
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(46, 125, 50, 0.5);
+}
+
+.fab-btn:active {
+  transform: scale(0.98);
+}
+
+/* ---------- BOTTOM NAVIGATION - PERFECTLY CENTERED ---------- */
+.bottom-navigation {
+  background: #ffffff;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  padding: 12px 20px;
+  width: 100%;
+  margin-top: auto;
+}
+
+.bottom-navigation button {
+  background: none;
+  border: none;
+  font-size: 13px;
+  color: #9ca3af;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  transition: all 0.3s;
+  padding: 8px 16px;
+  border-radius: 25px;
+  min-width: 70px;
+}
+
+.bottom-navigation button:hover {
+  color: #2e7d32;
+  background: #e8f5e9;
+  transform: translateY(-2px);
+}
+
+/* Active button style */
+.bottom-navigation button.active {
+  color: #2e7d32;
+  background: #e8f5e9;
+  font-weight: 600;
+}
+
+/* Navigation icons style */
+.bottom-navigation button span:first-child {
+  font-size: 22px;
+}
+
+/* ---------- RESPONSIVE FOR MOBILE ---------- */
+@media (max-width: 430px) {
+  .bottom-navigation {
+    gap: 30px;
+    padding: 10px 15px;
+  }
+  
+  .bottom-navigation button {
+    font-size: 11px;
+    padding: 6px 12px;
+    min-width: 60px;
+  }
+  
+  .bottom-navigation button span:first-child {
+    font-size: 20px;
+  }
+  
+  .fab-btn {
+    bottom: 15px;
+    right: 15px;
+    width: 50px;
+    height: 50px;
+    font-size: 26px;
+  }
+}
+
+/* ---------- EXTRA SMALL DEVICES ---------- */
+@media (max-width: 380px) {
+  .bottom-navigation {
+    gap: 20px;
+    padding: 8px 12px;
+  }
+  
+  .bottom-navigation button {
+    font-size: 10px;
+    padding: 5px 8px;
+    min-width: 50px;
+  }
+  
+  .bottom-navigation button span:first-child {
+    font-size: 18px;
+  }
+  
+  .fab-btn {
+    bottom: 10px;
+    right: 10px;
+    width: 46px;
+    height: 46px;
+    font-size: 24px;
+  }
+}

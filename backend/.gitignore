@@ -1,0 +1,12 @@
+# .NET / ASP.NET Core ignore
+bin/
+obj/
+.vs/
+*.csproj.user
+*.user
+*.userprefs
+*.log
+[Bb]in/
+[Oo]bj/
+$(MSBuildProjectName).csproj.FileListAbsolute.txt
+<|close|>response<|sep|><|close|>message<|sep|>

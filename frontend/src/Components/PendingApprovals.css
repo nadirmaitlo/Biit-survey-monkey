@@ -1,0 +1,176 @@
+/* Wrapper */
+.wrapper {
+  background: #f4f6f8;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+/* Container */
+.container-box {
+  width: 380px;
+  background: white;
+  padding: 16px;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* Search */
+.search-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  background: #f1f3f5;
+  margin-bottom: 12px;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+  background: #eef0f2;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.tab-btn.active {
+  background: #2e7d32;
+  color: white;
+}
+
+/* Card */
+.card {
+  background: #f5f6f7;
+  border-radius: 16px;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+
+/* Title */
+.card-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 8px 0;
+}
+
+/* Meta */
+.meta {
+  font-size: 12px;
+  color: #666;
+}
+
+/* Status */
+.status {
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  display: inline-block;
+}
+
+/* Status Colors */
+.status.pending {
+  background: #fff3cd;
+  color: #b26a00;
+}
+
+.status.approved {
+  background: #e6f4ea;
+  color: #2e7d32;
+}
+
+.status.rejected {
+  background: #fdecea;
+  color: #d32f2f;
+}
+
+/* Buttons */
+.actions {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.preview-btn {
+  background-color: #238911;
+  color: #ffffff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  flex: 1;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.preview-btn:hover {
+  background-color: #2fd052;
+}
+
+.preview-btn:active {
+  transform: scale(0.98);
+}
+
+.preview-btn:disabled {
+  background-color: #3bba39;
+  cursor: not-allowed;
+}
+
+.approve-btn {
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  flex: 1;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.approve-btn:hover {
+  background: #1b5e20;
+}
+
+.approve-btn:active {
+  transform: scale(0.98);
+}
+
+.reject-btn {
+  background: #d32f2f;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  flex: 1;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.reject-btn:hover {
+  background: #b71c1c;
+}
+
+.reject-btn:active {
+  transform: scale(0.98);
+}

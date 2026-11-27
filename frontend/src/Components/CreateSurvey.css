@@ -1,0 +1,364 @@
+/* CreateSurvey.css */
+
+/* ---------- RESET ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ---------- WRAPPER ---------- */
+.create-survey-wrapper {
+  min-height: 100vh;
+  background: #f6f8f6;
+  display: flex;
+  justify-content: center;
+  padding-bottom: 20px;
+}
+
+/* ---------- CONTAINER ---------- */
+.create-survey-container {
+  width: 100%;
+  max-width: 430px;
+  background: #ffffff;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* ---------- HEADER ---------- */
+.survey-header {
+  background: #ffffff;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #2e7d32;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+
+.back-btn:hover:not(:disabled) {
+  transform: translateX(-3px);
+  color: #1b5e20;
+}
+
+.back-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.header-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #2e7d32;
+  flex: 1;
+}
+
+/* ---------- FORM SECTIONS ---------- */
+.form-section {
+  padding: 16px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.form-section h2 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.form-section label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 6px;
+  margin-top: 10px;
+}
+
+.form-section label:first-of-type {
+  margin-top: 0;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: all 0.3s;
+  background: #f9f9f9;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #2e7d32;
+  background: #ffffff;
+  box-shadow: 0 0 0 2px rgba(46, 125, 50, 0.1);
+}
+
+.form-input:disabled {
+  background: #f0f0f0;
+  cursor: not-allowed;
+}
+
+/* ---------- TARGET AUDIENCE BOX ---------- */
+.target-box {
+  background: #f5f5f5;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.target-box p {
+  font-size: 13px;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.target-box p strong {
+  color: #2e7d32;
+}
+
+/* ---------- GREEN BUTTON ---------- */
+.green-btn {
+  width: 100%;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.green-btn:hover:not(:disabled) {
+  background: #1b5e20;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(46, 125, 50, 0.3);
+}
+
+.green-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ---------- QUESTION CARD ---------- */
+.question-card {
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid #e8e8e8;
+}
+
+.question-card h3 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #2e7d32;
+  margin-bottom: 12px;
+}
+
+/* ---------- TYPE BUTTONS ---------- */
+.type-buttons {
+  display: flex;
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.type-btn {
+  flex: 1;
+  padding: 8px;
+  background: #eef0f2;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+  color: #555;
+}
+
+.type-btn.active {
+  background: #2e7d32;
+  color: white;
+}
+
+.type-btn:hover:not(:disabled) {
+  background: #d0d5d9;
+}
+
+.type-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ---------- TRUE FALSE BOX ---------- */
+.true-false-box {
+  display: flex;
+  gap: 20px;
+  padding: 10px;
+  background: #ffffff;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.true-false-box label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+}
+
+.true-false-box input[type="radio"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #2e7d32;
+}
+
+/* ---------- FOOTER ACTIONS ---------- */
+.footer-actions {
+  padding: 16px;
+  background: #ffffff;
+  border-top: 1px solid #e8e8e8;
+  position: sticky;
+  bottom: 0;
+}
+
+.publish-btn {
+  width: 100%;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.publish-btn:hover:not(:disabled) {
+  background: #1b5e20;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(46, 125, 50, 0.4);
+}
+
+.publish-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ---------- ERROR/DEBUG BOX ---------- */
+.error-debug {
+  margin: 10px;
+  padding: 15px;
+  border-radius: 10px;
+  background: #fee8e8;
+  border: 1px solid #f5a5a5;
+  color: #c41e3a;
+  font-family: monospace;
+  font-size: 12px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.debug-box {
+  margin: 10px;
+  padding: 15px;
+  border-radius: 10px;
+  background: #f0f8ff;
+  border: 1px solid #4da6ff;
+  color: #003d99;
+  font-family: monospace;
+  font-size: 11px;
+  max-height: 400px;
+  overflow-y: auto;
+  position: relative;
+}
+
+.copy-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 5px 10px;
+  background: #4da6ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 11px;
+  transition: all 0.3s;
+}
+
+.copy-btn:hover {
+  background: #2e7d32;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 480px) {
+  .create-survey-container {
+    max-width: 100%;
+  }
+  
+  .form-section {
+    padding: 12px;
+  }
+  
+  .question-card {
+    padding: 12px;
+  }
+  
+  .type-buttons {
+    gap: 8px;
+  }
+  
+  .type-btn {
+    padding: 6px;
+    font-size: 12px;
+  }
+  
+  .true-false-box {
+    gap: 15px;
+  }
+}
+
+/* ---------- LOADING STATE ---------- */
+.loading-state {
+  text-align: center;
+  padding: 40px;
+  color: #2e7d32;
+}
+
+/* ---------- SCROLLBAR ---------- */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2e7d32;
+  border-radius: 2px;
+}

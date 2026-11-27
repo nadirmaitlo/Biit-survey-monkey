@@ -1,0 +1,288 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Background */
+.min-h-screen {
+  min-height: 100vh;
+}
+
+.flex {
+  display: flex;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.p-4 {
+  padding: 16px;
+}
+
+/* Gradient Background */
+.bg-gradient-to-br {
+  background: linear-gradient(135deg, #eef2ff, #dbeafe);
+}
+
+/* Card */
+.bg-white {
+  background: #fff;
+}
+
+.rounded-2xl {
+  border-radius: 16px;
+}
+
+.shadow-xl {
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.w-full {
+  width: 100%;
+}
+
+.max-w-md {
+  max-width: 400px;
+}
+
+.overflow-hidden {
+  overflow: hidden;
+}
+
+/* Header */
+.bg-indigo-700 {
+  background:green;
+}
+
+.text-white {
+  color: #fff;
+}
+
+.py-6 {
+  padding: 20px 0;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-2xl {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.text-indigo-200 {
+  color: #c7d2fe;
+}
+
+.text-sm {
+  font-size: 13px;
+}
+
+/* Form Container */
+.p-6 {
+  padding: 20px;
+}
+
+.text-xl {
+  font-size: 18px;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.text-gray-800 {
+  color: #333;
+}
+
+.text-gray-500 {
+  color: #666;
+}
+
+.mb-1 {
+  margin-bottom: 5px;
+}
+
+.mb-2 {
+  margin-bottom: 8px;
+}
+
+.mb-4 {
+  margin-bottom: 15px;
+}
+
+.mb-6 {
+  margin-bottom: 20px;
+}
+
+/* Labels */
+.block {
+  display: block;
+}
+
+.font-medium {
+  font-weight: 500;
+}
+
+.text-gray-700 {
+  color: #444;
+}
+
+/* Role Buttons */
+.flex.gap-3 {
+  gap: 10px;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.py-2 {
+  padding: 8px;
+}
+
+.px-3 {
+  padding: 0 10px;
+}
+
+.rounded-md {
+  border-radius: 6px;
+}
+
+.capitalize {
+  text-transform: capitalize;
+}
+
+.transition-colors {
+  transition: 0.3s;
+}
+
+/* Active Role */
+.bg-indigo-600 {
+  background:green;
+}
+
+.shadow-sm {
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Inactive Role */
+.bg-gray-100 {
+  background: #f3f4f6;
+}
+
+.bg-gray-100:hover {
+  background: #e5e7eb;
+}
+
+.text-gray-700 {
+  color: #374151;
+}
+
+/* Inputs */
+.w-full {
+  width: 100%;
+}
+
+.px-3.py-2 {
+  padding: 8px;
+}
+
+.border {
+  border: 1px solid #ccc;
+}
+
+.border-gray-300 {
+  border-color: #d1d5db;
+}
+
+.rounded-md {
+  border-radius: 6px;
+}
+
+input {
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color:green;
+  box-shadow: 0 0 5px rgba(79, 70, 229, 0.3);
+}
+
+/* Button */
+.w-full {
+  width: 100%;
+}
+
+.bg-indigo-600 {
+  background:green;
+}
+
+.hover\:bg-indigo-700:hover {
+  background:green;
+}
+
+.text-white {
+  color: white;
+}
+
+.py-2 {
+  padding: 10px;
+}
+
+.rounded-md {
+  border-radius: 6px;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+}
+
+/* Error */
+.text-red-600 {
+  color: #dc2626;
+}
+
+.bg-red-50 {
+  background: #fee2e2;
+}
+
+.p-2 {
+  padding: 8px;
+}
+
+.rounded {
+  border-radius: 6px;
+}
+
+/* Footer */
+.mt-6 {
+  margin-top: 20px;
+}
+
+.text-xs {
+  font-size: 12px;
+}
+
+.text-gray-400 {
+  color: #9ca3af;
+}
+
+.border-t {
+  border-top: 1px solid #eee;
+}
+
+.pt-4 {
+  padding-top: 15px;
+}

@@ -1,0 +1,562 @@
+/* MySubmissions.css */
+
+/* Wrapper */
+.wrapper {
+  background: #f4f6f8;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding-bottom: 70px;
+}
+
+/* Mobile Container */
+.container-box {
+  width: 380px;
+  max-width: 100%;
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 0;
+}
+
+/* Header */
+.title {
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 15px;
+  color: #1a1a1a;
+}
+
+/* Search */
+.search-input {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: #f1f3f5;
+  margin-bottom: 15px;
+  outline: none;
+  font-size: 13px;
+  transition: all 0.3s;
+}
+
+.search-input:focus {
+  border-color: #2e7d32;
+  background: #fff;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.filter-btn {
+  flex: 1;
+  padding: 6px 8px;
+  border-radius: 20px;
+  border: none;
+  background: #eef0f2;
+  color: #555;
+  font-size: 11px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: 500;
+}
+
+.filter-btn:hover {
+  background: #e0e0e0;
+  transform: translateY(-1px);
+}
+
+.filter-btn.active {
+  background: #2e7d32;
+  color: #fff;
+  box-shadow: 0 2px 4px rgba(46, 125, 50, 0.3);
+}
+
+/* Section Titles */
+.submission-section {
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-size: 12px;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 10px;
+  padding-left: 5px;
+  border-left: 3px solid #2e7d32;
+}
+
+/* Cards - Status wise styling */
+.submission-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: 1px solid #e8e8e8;
+  transition: all 0.3s;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.submission-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Card border colors based on status */
+.submission-card.pending {
+  border-left: 4px solid #ff9800;
+  background: #fffef7;
+}
+
+.submission-card.approved {
+  border-left: 4px solid #2e7d32;
+  background: #f8fff8;
+}
+
+.submission-card.rejected {
+  border-left: 4px solid #d32f2f;
+  background: #fff8f8;
+  opacity: 0.85;
+}
+
+/* Submission Info */
+.submission-info {
+  margin-bottom: 8px;
+}
+
+/* Title - Black Color with normal weight */
+.submission-title {
+  font-size: 14px;
+  font-weight: 500;
+  margin: 6px 0 4px;
+  color: #000000;
+  font-family: inherit;
+}
+
+/* Submission ID */
+.submission-id {
+  font-size: 10px;
+  color: #999;
+  display: block;
+}
+
+/* Status Badges */
+.status {
+  font-size: 10px;
+  padding: 3px 10px;
+  border-radius: 16px;
+  font-weight: 500;
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+/* Pending Status */
+.status.pending {
+  background: #fff3e0;
+  color: #e65100;
+  border: 1px solid #ffb74d;
+}
+
+/* Approved Status */
+.status.approved {
+  background: #e8f5e9;
+  color: #2e7d32;
+  border: 1px solid #81c784;
+}
+
+/* Rejected Status */
+.status.rejected {
+  background: #ffebee;
+  color: #d32f2f;
+  border: 1px solid #ef9a9a;
+}
+
+/* View Button */
+.view-btn {
+  width: 100%;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  transition: all 0.3s;
+  margin-top: 6px;
+}
+
+.view-btn:hover {
+  background: #1b5e20;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(46, 125, 50, 0.3);
+}
+
+.view-btn:active {
+  transform: translateY(0);
+}
+
+/* Summary Cards */
+.summary {
+  display: flex;
+  gap: 8px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.summary-item {
+  flex: 1;
+  padding: 8px 6px;
+  border-radius: 10px;
+  text-align: center;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.summary-item:hover {
+  transform: translateY(-2px);
+}
+
+.summary-label {
+  display: block;
+  font-size: 9px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  margin-bottom: 4px;
+}
+
+.summary-number {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Total Summary */
+.summary-item.total {
+  background: #e8eaf6;
+  color: #3949ab;
+  border: 1px solid #c5cae9;
+}
+
+/* Pending Summary */
+.summary-item.pending {
+  background: #fff3e0;
+  color: #e65100;
+  border: 1px solid #ffcc80;
+}
+
+/* Approved Summary */
+.summary-item.approved {
+  background: #e8f5e9;
+  color: #2e7d32;
+  border: 1px solid #a5d6a7;
+}
+
+/* Rejected Summary */
+.summary-item.rejected {
+  background: #ffebee;
+  color: #d32f2f;
+  border: 1px solid #ef9a9a;
+}
+
+/* Empty State */
+.empty-text {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+  font-size: 13px;
+}
+
+/* Modal Overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Modal Content */
+.modal-content {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  width: 320px;
+  max-width: 90%;
+  position: relative;
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Modal Close Button */
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #f0f0f0;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #666;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+
+.modal-close:hover {
+  background: #e0e0e0;
+  color: #333;
+}
+
+/* Modal Header */
+.modal-header {
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+  font-weight: 500;
+}
+
+/* Detail Cards in Modal */
+.detail-card {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.detail-label {
+  font-size: 10px;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 4px;
+  letter-spacing: 0.3px;
+}
+
+.detail-value {
+  font-size: 13px;
+  color: #333;
+  word-wrap: break-word;
+}
+
+/* Survey Title in Modal */
+.title-value {
+  font-size: 16px;
+  font-weight: 500;
+  color: #000000;
+}
+
+/* Status Badge Large for Modal */
+.status-badge-large {
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: 16px;
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.status-badge-large.pending {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.status-badge-large.approved {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.status-badge-large.rejected {
+  background: #ffebee;
+  color: #d32f2f;
+}
+
+/* Modal View Button */
+.modal-view-btn {
+  width: 100%;
+  padding: 8px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 14px;
+  transition: all 0.3s;
+}
+
+.modal-view-btn:hover {
+  background: #1b5e20;
+  transform: translateY(-1px);
+}
+
+/* ---------- BOTTOM NAVIGATION - CENTERED ---------- */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 380px;
+  max-width: 100%;
+  background: #ffffff;
+  border-top: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 8px 16px;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 10px;
+  color: #888;
+  cursor: pointer;
+  transition: all 0.3s;
+  padding: 6px 12px;
+  border-radius: 20px;
+  min-width: 60px;
+}
+
+.nav-item:hover {
+  background: #f0f0f0;
+  transform: translateY(-2px);
+}
+
+.nav-item.active {
+  color: #2e7d32;
+  font-weight: 500;
+  background: #e8f5e9;
+}
+
+/* Icon spacing for nav */
+.nav-icon {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+/* Navigation text */
+.nav-item span:last-child {
+  font-size: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 430px) {
+  .bottom-nav {
+    gap: 25px;
+    padding: 6px 12px;
+  }
+  
+  .nav-item {
+    padding: 4px 8px;
+    min-width: 50px;
+  }
+  
+  .nav-icon {
+    font-size: 18px;
+  }
+  
+  .nav-item span:last-child {
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 380px) {
+  .container-box {
+    width: 100%;
+    padding: 12px;
+  }
+  
+  .summary-label {
+    font-size: 8px;
+  }
+  
+  .summary-number {
+    font-size: 14px;
+  }
+  
+  .submission-title {
+    font-size: 13px;
+  }
+  
+  .view-btn {
+    font-size: 11px;
+    padding: 6px 10px;
+  }
+  
+  .title {
+    font-size: 15px;
+  }
+  
+  .bottom-nav {
+    gap: 20px;
+    padding: 5px 10px;
+  }
+  
+  .nav-item {
+    padding: 3px 6px;
+    min-width: 45px;
+  }
+}
+
+/* Loading State */
+.loading-spinner {
+  text-align: center;
+  padding: 40px;
+  color: #2e7d32;
+  font-size: 13px;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2e7d32;
+  border-radius: 2px;
+}
